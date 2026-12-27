@@ -43,10 +43,10 @@
     <img src="https://raw.githubusercontent.com/nikitabandiwar/genie-ai/main/docs/screenshots/02-features.png" width="80%" alt="Twiggy Genie" />
   </a>
   <br/>
-  <a href="https://genie-ai-snowy.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-00C9FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+  <a href="https://genie-ai-snowy.vercel.app"><img src="https://badgen.net/badge/Live/Demo/00C9FF?icon=vercel&scale=1.4" alt="Live demo" /></a>
   <a href="https://github.com/nikitabandiwar/genie-ai"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
-  <img src="https://img.shields.io/badge/Evals-25%2F25-2ea44f?style=for-the-badge" alt="Evals" />
-  <img src="https://img.shields.io/badge/Cost-%E2%82%B90-2ea44f?style=for-the-badge" alt="Cost" />
+  <img src="https://badgen.net/badge/Evals/25%2F25/green?scale=1.4" alt="Evals" />
+  <img src="https://badgen.net/badge/Cost/%E2%82%B90/green?scale=1.4" alt="Cost" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:2C5364,100:0F2027&height=120&section=footer" width="100%" alt="Footer" />
